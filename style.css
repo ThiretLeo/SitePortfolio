@@ -297,3 +297,69 @@ h2 {
   cursor: crosshair;
   transform: scale(2);
 } */
+/* ////////////////////////////////////Slider/////////////////////////////////// */
+
+
+.slider-1 {
+  max-width: 500px;
+  margin: 100px auto;
+  overflow: hidden;
+  border: 1px solid rgb(255, 255, 255);
+}
+
+.slider-1 .slider {
+  display: flex;
+  animation: slider-1 20s infinite ease-in-out;
+}
+.slider div {
+  
+  /* background-color: rgb(0, 0, 0); */
+  flex-shrink: 0;
+  padding: 0px 0px;
+  width: 100%;
+  
+}
+
+.slider div img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.slider p {
+  
+  background-color: red;
+  flex-shrink: 0;
+  padding: 75px 0px;
+  width: 100%;
+  
+}
+@keyframes slider-1 {
+  0%,
+  20% {
+    transform: translateX(0);
+  } 25%,
+  45% {
+    transform: translateX(-100%);
+}50%,
+  70% {
+    transform: translateX(-200%);
+  } 75%,
+  95% {
+    transform: translateX(-300%);
+  } 100% {
+    transform: translateX(-400%);
+  }
+}
+
+/* ////////////////////////////////////Autres/////////////////////////////////// */
+
+
+.Grid-UX90 table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: center;
+  margin: 15px 0;
+}
+#table td {
+  border: 1px solid #000000;
+}
