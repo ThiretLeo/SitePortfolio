@@ -217,16 +217,28 @@ h2 {
 .Grid-UX90 {
   display: grid;
   grid-template-areas:
-    "a1 a2 a3 "
-    "b1 b2 b3 "
-    "c1 c2 c3 "
-    "d1 d2 d3 "
-    "e1 e2 e3 ";
+    "a b b "
+    "c c c ";
 }
 
-#img1 {
-  grid-area: b2;
+#Table {
+  grid-area: a;
+  margin: 10px auto;
 }
+
+#Video {
+  grid-area: b;
+  height: 90%;
+  width: 90%;
+  padding: 20px;
+}
+
+#description {
+  grid-area: c;
+}
+
+
+
 
 .Grid {
   display: grid;
@@ -360,6 +372,10 @@ h2 {
   text-align: center;
   margin: 15px 0;
 }
+#table {
+  padding: 10px;
+}
+
 #table td {
   border: 1px solid #000000;
 }
